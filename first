@@ -6,26 +6,29 @@ while m == 1:
     
     print(f"Current balance:{num}")
     method = input("Are you gonna withdraw or depostit?(type end to end):\t").lower()
-    amount = eval(input( f"enter amount for {method}:\t"))
+    
 
     if method == "withdraw":
-    
+        amount = eval(input( f"enter amount for {method}:\t"))
         num -= amount
 
-        print("Great!")
+        print(f"Great! Your remaining balance is: {num}")
         if num <= 0:
-            print("You dont have enough balance")
+            print("You dont have enough balance.")
             
     elif method == "deposit":
+        amount = eval(input( f"enter amount for {method}:\t"))
         num += amount
 
-        print(f"new balance: {num}" )
-    elif amount == 0:
+        print(f"new balance: {num}" )    
+    
+    elif method == "end":
         m = 0
-    
-    
-    else:
-        print("Sorry,Invalid input")
 
+    else:
+        print("Sorry,Invalid input.")
+
+    
+    
 else:
-    print("stop")
+    print("Transaction stopped.")
